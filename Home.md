@@ -10,6 +10,10 @@ Welcome to Ehiwe School of Technical writing. In today's class we will learn abo
 
 ## Subject Categories
 
+
 ### Heading 3
 
 Welcome to the writing-sample-1 wiki!
+
+Contact Us [ehiwed@yahoo](mailto:ehiwed@yahoo.com)
+
