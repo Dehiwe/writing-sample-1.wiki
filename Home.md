@@ -3,13 +3,11 @@ Welcome to Ehiwe School of Technical writing. In today's class we will learn abo
 
 | Class Type | Class Description |
 --- | --- | 
-| Kindergarten | This is the class for toddlers below the age of 2 years 
-| Playgroup | This is class for children between the age of 2 and 5 years 
-| Nursery  | This is the class for six year olds 
-
+| Kindergarten | This is the class for toddlers below the age of 2 years |
+| Playgroup | This is class for children between the age of 2 and 5 years |
+| Nursery  | This is the class for six year olds |
 
 ## Subject Categories
-
 
 ### Heading 3
 
