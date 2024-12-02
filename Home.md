@@ -13,5 +13,5 @@ Welcome to Ehiwe School of Technical writing. In today's class we will learn abo
 
 Welcome to the writing-sample-1 wiki!
 
-Contact Us [ehiwed@yahoo](mailto:ehiwed@yahoo.com)
+Contact Us [ehiwed@yahoo.com](mailto:ehiwed@yahoo.com)
 
