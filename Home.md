@@ -1,3 +1,10 @@
+
+# Table of Content
+1. [Ehiwe School of Technical Writing](#ehiwe-school-of-technical-writing)
+2. [Subject Categories](#subject-categories)
+3. [Greetings](#Greetings)
+
+
 # Ehiwe School of Technical Writing
 Welcome to Ehiwe School of Technical writing. In today's class we will learn about the different categorization of classes we have.
 
@@ -9,7 +16,8 @@ Welcome to Ehiwe School of Technical writing. In today's class we will learn abo
 
 ## Subject Categories
 ![An Image of a bird .](https://github.com/Dehiwe/writing-sample-1/blob/main/birdimage.jpg)
-### Heading 3
+
+### Greetings
 
 Welcome to the writing-sample-1 wiki!
 
