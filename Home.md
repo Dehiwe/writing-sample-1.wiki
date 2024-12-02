@@ -8,7 +8,7 @@ Welcome to Ehiwe School of Technical writing. In today's class we will learn abo
 | Nursery  | This is the class for six year olds |
 
 ## Subject Categories
-
+![An Image of a bird .](https://github.com/Dehiwe/writing-sample-1/blob/main/birdimage.jpg)
 ### Heading 3
 
 Welcome to the writing-sample-1 wiki!
