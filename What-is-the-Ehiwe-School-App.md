@@ -8,4 +8,4 @@ The application has the following features:
 3. Feature 3
 
 ### Example
-An example of feature in is arranging student files by first names.
+An example of feature 1 is arranging student files by first names.
